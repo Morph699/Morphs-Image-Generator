@@ -1,4 +1,4 @@
-<img width="1280" height="1920" alt="1793188189117-01a18257-a80d-75ce-8a2d-2d77bb83de65" src="https://github.com/user-attachments/assets/ff32a7b2-5220-4832-9e53-6f456051ea85" />
+<img width="896" height="381" alt="image" src="https://github.com/user-attachments/assets/b7b26b7f-1854-4fb8-b881-52c31208e9a6" />
 
 # Morphs Image Generator — Architectural & Feature Specification
 
